@@ -236,11 +236,10 @@ npx expo start
 
 | Screen           | Preview                     |
 | :--------------- | :-------------------------- |
-| Splash Screen    | _`screenshot_splash.png`_   |
-| Sign In          | _`screenshot_signin.png`_   |
-| Sign Up          | _`screenshot_signup.png`_   |
-| Home / Chat List | _`screenshot_home.png`_     |
-| Chat Room        | _`screenshot_chatroom.png`_ |
+| Sign In          | _<img src="https://github.com/user-attachments/assets/ab7fb128-bdaf-467d-adf0-e44618a99658" width="250"/>_   |
+| Sign Up          | _<img src="https://github.com/user-attachments/assets/c53a2b17-508d-4fb8-bc23-994e08363316" width="250"/>_   |
+| Home / Chat List | _<img src="https://github.com/user-attachments/assets/4a813dc1-c892-4bac-8f93-5c8cf0fd16c2" width="250"/>_     |
+| Chat Room        | _<img src="https://github.com/user-attachments/assets/89928b6d-9617-4e77-b5d0-769cbadbc8dd" width="250"/>_ |
 
 ---
 
